@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "mountain",
+    "name": "Mountain",
+    "sanskrit": "Tadasana",
+    "license": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "Mr-yoga-mountain-pose-1.jpg"
+  },
+  {
+    "slug": "downward-dog",
+    "name": "Downward-Facing Dog",
+    "sanskrit": "Adho Mukha Svanasana",
+    "license": "CC BY 3.0",
+    "licurl": "https://creativecommons.org/licenses/by/3.0",
+    "file": "Downward-Facing-Dog.JPG"
+  },
+  {
+    "slug": "tree",
+    "name": "Tree",
+    "sanskrit": "Vrksasana",
+    "license": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "Postura da Árvore Yoga.jpg"
+  },
+  {
+    "slug": "warrior-1",
+    "name": "Warrior I",
+    "sanskrit": "Virabhadrasana I",
+    "license": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "file": "Virabhadrasana I - Warrior Pose I.jpg"
+  },
+  {
+    "slug": "warrior-2",
+    "name": "Warrior II",
+    "sanskrit": "Virabhadrasana II",
+    "license": "CC BY 2.0",
+    "licurl": "https://creativecommons.org/licenses/by/2.0",
+    "file": "Virabhadrasana II - Warrior II Pose.jpg"
+  },
+  {
+    "slug": "triangle",
+    "name": "Triangle",
+    "sanskrit": "Utthita Trikonasana",
+    "license": "CC BY-SA 3.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "file": "A style of Trikonasana 1.JPG"
+  },
+  {
+    "slug": "cobra",
+    "name": "Cobra",
+    "sanskrit": "Bhujangasana",
+    "license": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "Bhujangasana1.JPG"
+  },
+  {
+    "slug": "childs-pose",
+    "name": "Child's Pose",
+    "sanskrit": "Balasana",
+    "license": "CC BY-SA 4.0",
+    "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file": "Balasana.JPG"
+  },
+  {
+    "slug": "bridge",
+    "name": "Bridge",
+    "sanskrit": "Setu Bandha Sarvangasana",
+    "license": "CC BY 3.0",
+    "licurl": "https://creativecommons.org/licenses/by/3.0",
+    "file": "Setubandhasana oblique view.JPG"
+  }
+]
